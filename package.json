@@ -1,0 +1,9 @@
+{
+  "name": "gmail-email-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted email open tracker for Gmail, built with Google Apps Script",
+  "scripts": {
+    "test": "node test/run.js"
+  }
+}
